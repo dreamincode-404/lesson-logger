@@ -1,0 +1,21 @@
+ask = input("1. What did you practise/Learn today?: ")
+rating = int(input("2. How much did you enjoy it(1 - 5?: "))
+
+# COMMENTS FOR DEPENDING ON RATING
+#needs coreecting tomorrow
+
+e = "Amazing stuff huhh xD!" #5
+d = " Still, pretty fun day.." #4
+c = "It wus done at least." #3
+b = "Meh.. gud enough" #2
+a = "Hahhh.. wanna sleep?" #1
+
+ratingDict = { 1:a, 2:b, 3:c, 4:d, 5:e } #to check num in dictionary
+
+if rating in ratingDict:
+    print(f" ...: so your learned: {ask} and rate it {rating} ... ")
+    print(ratingDict[rating])
+else:
+    print("The heck did u type man... gimme numbers x.x..")
+
+
