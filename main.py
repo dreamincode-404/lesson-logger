@@ -39,5 +39,8 @@ rows = [
 with open(file_path, mode='a', newline="", encoding="utf-8") as file:
     writer =csv.writer(file)
 
-    writer.writerow(headers)
+    if not headers:
+        writer.writerow(headers)          #Check if csv header is not populated
+    else:
+        print("Finish up...")
     writer.writerows(rows)
